@@ -1,10 +1,10 @@
-name = "pubg-lua-loader"
+name = "aionlinepak"
 main = "server_worker.js"
 compatibility_date = "2026-11-27"
 
 [vars]
 # Public GitHub raw URL of your 2.lua (edit USERNAME and REPO)
-GITHUB_RAW_URL = "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/2.lua"
+GITHUB_RAW_URL = "https://raw.githubusercontent.com/zakpubgskin/aionlinepak/refs/heads/main/2.lua"
 
 # XOR key must match logic_login_event.lua REMOTE_CONFIG.xor_key
 XOR_KEY = "ZAKPUBG2026"
