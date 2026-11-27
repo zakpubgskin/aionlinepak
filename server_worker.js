@@ -18,7 +18,7 @@ export default {
     const clientIP = request.headers.get("cf-connecting-ip") || "unknown";
 
     // Read from Wrangler env vars (set in wrangler.toml or Cloudflare dashboard)
-    const GITHUB_RAW_URL = env.GITHUB_RAW_URL || "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/2.lua";
+    const GITHUB_RAW_URL = env.GITHUB_RAW_URL || "https://raw.githubusercontent.com/zakpubgskin/aionlinepak/refs/heads/main/2.lua";
     const XOR_KEY = env.XOR_KEY || "ZAKPUBG2026";
 
     const headers = {
